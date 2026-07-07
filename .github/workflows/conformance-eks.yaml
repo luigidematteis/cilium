@@ -512,8 +512,7 @@ jobs:
             --output text)
           # Supposed to be one subnet and one CIDR with the default setup-eks-nodegroup config.
           CIDRV4=$(echo "$CIDRS" | awk '{print $1}')
-          #echo "ipv4_external_cidr=$CIDRV4" >> $GITHUB_OUTPUT
-          echo "ipv4_external_cidr=0.0.0.0/2" >> $GITHUB_OUTPUT
+          echo "ipv4_external_cidr=$CIDRV4" >> $GITHUB_OUTPUT
           echo "External CIDR: $CIDRV4"
 
       - name: Debug steps
