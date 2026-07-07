@@ -1,11 +1,20 @@
 .. _gs_clustermesh_services:
 
-**********************************
-Load-balancing & Service Discovery
-**********************************
+***************
+Global Services
+***************
 
-This tutorial will guide you to perform load-balancing and service
-discovery across multiple Kubernetes clusters when using Cilium.
+This tutorial guides you through using Cilium Global Services for cross-cluster
+service discovery and load-balancing.
+
+.. note::
+
+   Prefer :ref:`Multi-Cluster Services API (MCS-API) <gs_clustermesh_mcsapi>`
+   for most cross-cluster service discovery and load balancing use cases. Use
+   Global Services for advanced use cases that MCS-API does not support:
+   per-cluster Service definitions, using the same DNS domain as Kubernetes
+   Services, or using the
+   ``service.cilium.io/shared`` annotation.
 
 Prerequisites
 #############

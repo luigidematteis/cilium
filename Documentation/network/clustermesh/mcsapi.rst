@@ -1,10 +1,8 @@
 .. _gs_clustermesh_mcsapi:
 
-*********************************
-Multi-Cluster Services API (Beta)
-*********************************
-
-.. include:: ../../beta.rst
+**************************
+Multi-Cluster Services API
+**************************
 
 This tutorial will guide you to through the support of `Multi-Cluster Services API (MCS-API)`_ in Cilium.
 

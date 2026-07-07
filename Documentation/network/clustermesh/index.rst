@@ -16,8 +16,8 @@ Multi-cluster Networking
 
    intro
    setup
-   services
    mcsapi
+   services
    policy
    affinity
    aks-clustermesh-prep

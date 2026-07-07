@@ -7,8 +7,9 @@ Setting up Cluster Mesh
 
 This is a step-by-step guide on how to build a mesh of Kubernetes clusters by
 connecting them together, enable pod-to-pod connectivity across all clusters,
-define global services to load-balance between clusters and enforce security
-policies to restrict access.
+define multi-cluster services (with Multi-Cluster Services API or Global
+Services) to load-balance between clusters, and enforce security policies to
+restrict access.
 
 .. admonition:: Video
   :class: attention
@@ -281,7 +282,7 @@ Next Steps
 
 Logical next steps to explore from here are:
 
- * :ref:`gs_clustermesh_services`
+ * :ref:`gs_clustermesh_mcsapi`
  * :ref:`gs_clustermesh_network_policy`
 
 Troubleshooting
